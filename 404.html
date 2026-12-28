@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Page not found</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  const url = new URL(location.href);
+  if (new RegExp("^/fox/game/[A-Za-z0-9_-]+/?$").test(url.pathname)) {
+    url.searchParams.set("pagesReview", url.pathname);
+    url.pathname = "/fox/";
+    location.replace(url);
+  }
+</script></head><body>
+<h1>Page not found</h1><p><a href="/">Back to the home page</a></p>
+</body></html>
